@@ -24,8 +24,8 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 # Copiar los archivos estáticos construidos desde la etapa anterior
 COPY --from=build /app/dist /usr/share/nginx/html
 
-# Exponer el puerto 5720
-EXPOSE 5720
+# Exponer el puerto 5520
+EXPOSE 5520
 
 # Iniciar Nginx
 CMD ["nginx", "-g", "daemon off;"]
